@@ -5,7 +5,7 @@
   { "from": "/drug-discovery.html", "to": "/services/biopharma-qc/" },
   { "from": "/fal.html", "to": "/how-it-works.html" },
   { "from": "/gtm.html", "to": "/express-interest.html" },
-  { "from": "/in-silico.html", "to": "/services/biopharma-qc/" },
+  { "from": "/in-silico.html", "to": "/" },
   { "from": "/ivd.html", "to": "/" },
   { "from": "/kpis.html", "to": "/" },
   { "from": "/labos.html", "to": "/how-it-works.html" },

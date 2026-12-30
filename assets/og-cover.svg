@@ -18,14 +18,14 @@
   <text x="80" y="126" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="21" font-weight="700"
         letter-spacing="4" fill="#e05a2b">PROGRAMMABLE BIO</text>
   <text x="80" y="228" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="57" font-weight="400"
-        letter-spacing="-1.5" fill="#1a1a1a">Biopharma genomics,</text>
+        letter-spacing="-1.5" fill="#1a1a1a">From in-silico design</text>
   <text x="80" y="298" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="57" font-weight="400"
-        letter-spacing="-1.5" fill="#1a1a1a">built around</text>
+        letter-spacing="-1.5" fill="#1a1a1a">to wet-lab</text>
   <text x="80" y="368" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="57" font-weight="700"
-        letter-spacing="-1.5" fill="#e05a2b">nanopore QC.</text>
+        letter-spacing="-1.5" fill="#e05a2b">validation.</text>
   <rect x="80" y="414" width="92" height="3" fill="#1a1a1a"/>
   <text x="80" y="470" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="400"
-        fill="#4a4a4a">Plasmid and mRNA sequencing for biopharma teams.</text>
+        fill="#4a4a4a">NGS, nanopore QC, multi-omics &amp; bioinformatics.</text>
   <text x="80" y="544" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="600"
         fill="#0f6e56">A biopharma initiative of Nucleome Informatics Pvt Ltd</text>
 </svg>

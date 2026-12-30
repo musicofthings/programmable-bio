@@ -594,6 +594,7 @@ body.landing-page { background: var(--bg); color: var(--ink); font-family: var(-
 
 .landing-section--light { background: var(--bg); color: var(--ink); }
 .pillar-grid { gap: 14px; }
+.pillar-grid--services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .pillar-card {
   min-height: 460px;
   border-color: var(--border);
@@ -691,6 +692,7 @@ body.landing-page { background: var(--bg); color: var(--ink); font-family: var(-
 
 @media (max-width: 620px) {
   .landing-shell, .landing-nav__inner { width: min(100% - 32px, 900px); }
+  .pillar-grid--services { grid-template-columns: 1fr; }
   .access-form input[type="email"] { border-right-color: rgba(255, 255, 255, 0.22); }
   .assay-table { min-width: 0; }
   .assay-table thead {

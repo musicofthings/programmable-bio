@@ -1,7 +1,7 @@
 ---
 layout: layouts/landing.njk
-title: "Biopharma genomics and nanopore QC"
-description: "Programmable Bio is a biopharma genomics initiative of Nucleome Informatics, with nanopore-based plasmid and mRNA QC at the centre."
+title: "From in-silico design to wet-lab validation"
+description: "Programmable Bio connects in-silico biology with Nucleome Informatics' NGS, nanopore QC, multi-omics, and bioinformatics services."
 navActive: "home"
 extraCss: landing.css
 permalink: "/"
@@ -9,17 +9,17 @@ permalink: "/"
 <section class="landing-hero">
   <div class="landing-shell landing-hero__grid">
     <div class="landing-hero__copy">
-      <div class="landing-kicker"><span></span> A biopharma initiative of Nucleome Informatics</div>
-      <h1>Sequence-level evidence for <em>biopharma quality.</em></h1>
-      <p class="landing-hero__lead">Programmable Bio brings Nucleome Informatics' genomics capabilities to biopharma teams, with Oxford Nanopore-based plasmid and mRNA QC as the lead service.</p>
+      <div class="landing-kicker"><span></span> Programmable biology · A Nucleome Informatics initiative</div>
+      <h1>From <em>in-silico design</em> to wet-lab validation.</h1>
+      <p class="landing-hero__lead">Programmable Bio connects computational hypotheses and candidate designs to empirical evidence through Nucleome Informatics' NGS, nanopore QC, multi-omics, and bioinformatics services. Start with the biological question; scope the right sequencing and validation approach with Nucleome.</p>
       <div class="landing-actions">
-        <a class="landing-button" href="{{ site.contactUrl }}">Discuss a QC project <span aria-hidden="true">&rarr;</span></a>
-        <a class="landing-text-link" href="#services">Explore biopharma services <span aria-hidden="true">&darr;</span></a>
+        <a class="landing-button" href="{{ site.contactUrl }}">Discuss a validation workflow <span aria-hidden="true">&rarr;</span></a>
+        <a class="landing-text-link" href="#workflow">Explore the evidence loop <span aria-hidden="true">&darr;</span></a>
       </div>
-      <div class="landing-proof" role="group" aria-label="Programmable Bio focus">
-        <div><strong>Plasmid DNA</strong><span>Nanopore-based QC</span></div>
-        <div><strong>mRNA</strong><span>Nanopore-based QC</span></div>
-        <div><strong>Hyderabad</strong><span>Nucleome Informatics</span></div>
+      <div class="landing-proof" role="group" aria-label="Programmable biology model">
+        <div><strong>In silico</strong><span>Hypotheses and designs</span></div>
+        <div><strong>NGS &amp; QC</strong><span>Experimental evidence</span></div>
+        <div><strong>Bioinformatics</strong><span>Interpret and iterate</span></div>
       </div>
     </div>
 
@@ -44,14 +44,53 @@ permalink: "/"
   </div>
 </section>
 
+<div class="ecosystem" role="group" aria-label="Programmable biology evidence loop">
+  <div class="landing-shell ecosystem__inner">
+    <span class="ecosystem__label">A continuous loop from computational hypothesis to measured biology</span>
+    <div class="ecosystem__logos" role="group" aria-label="Workflow stages">
+      <span>In-silico hypothesis</span><span>Study design</span><span>NGS &amp; wet-lab QC</span><span>Bioinformatics</span><span>Next experiment</span>
+    </div>
+  </div>
+</div>
+
+<section class="landing-section landing-section--problem" id="model">
+  <div class="landing-shell">
+    <div class="landing-section__intro landing-section__intro--wide">
+      <div class="landing-kicker landing-kicker--dark"><span></span> The programmable biology model</div>
+      <h2>Computation proposes. <em>Experiments test.</em></h2>
+      <p>In-silico models can help prioritize biological hypotheses and candidate designs. The next step is evidence from real samples: sequence-level QC, NGS studies, and fit-for-purpose analysis that can inform what to investigate next.</p>
+    </div>
+    <div class="bottleneck-map" role="group" aria-label="From computational hypotheses to experimental evidence">
+      <div class="bottleneck-map__side">
+        <span class="bottleneck-map__eyebrow">Digital starting point</span>
+        <strong>In silico</strong>
+        <p>Hypotheses, designs, and candidate sequences</p>
+      </div>
+      <div class="bottleneck-map__bridge" aria-hidden="true">
+        <i></i><i></i><i></i>
+        <span>test the hypothesis</span>
+      </div>
+      <div class="bottleneck-map__side bottleneck-map__side--physical">
+        <span class="bottleneck-map__eyebrow">Empirical evidence</span>
+        <strong>NGS + QC</strong>
+        <p>Measured sequence and molecular data</p>
+      </div>
+    </div>
+    <div class="landing-statement">
+      <span>One connected model</span>
+      <p>Use sequencing, QC, and bioinformatics to turn a computational question into <strong>evidence for the next experiment.</strong></p>
+    </div>
+  </div>
+</section>
+
 <section class="landing-section landing-section--problem" id="services">
   <div class="landing-shell">
     <div class="landing-section__intro landing-section__intro--wide">
-      <div class="landing-kicker landing-kicker--dark"><span></span> Biopharma services</div>
-      <h2>Start with the molecule. <em>Choose the sequencing question.</em></h2>
-      <p>Prioritized for biopharma quality and research needs, with service scope confirmed with Nucleome before project intake.</p>
+      <div class="landing-kicker landing-kicker--dark"><span></span> Nucleome services for biopharma</div>
+      <h2>Choose the evidence that answers <em>your question.</em></h2>
+      <p>Programmable Bio brings Nucleome's sequencing and analysis capabilities into the design-to-validation loop. Plasmid and mRNA nanopore QC is the priority offer; broader NGS and multi-omics services support related development and research questions.</p>
     </div>
-    <div class="pillar-grid">
+    <div class="pillar-grid pillar-grid--services">
       <article class="pillar-card">
         <div class="pillar-card__top"><span>01 · PRIORITY</span><div class="pillar-icon pillar-icon--signal" aria-hidden="true"><i></i></div></div>
         <h3>Nanopore plasmid &amp; mRNA QC</h3>
@@ -59,13 +98,19 @@ permalink: "/"
         <a href="/services/biopharma-qc/">Explore biopharma QC &rarr;</a>
       </article>
       <article class="pillar-card">
-        <div class="pillar-card__top"><span>02 · BIOPROCESSING</span><div class="pillar-icon pillar-icon--nodes" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+        <div class="pillar-card__top"><span>02 · NGS &amp; MULTI-OMICS</span><div class="pillar-icon pillar-icon--nodes" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+        <h3>Long-read NGS &amp; multi-omics</h3>
+        <p>Genomics, transcriptomics, epigenomics, and integrated analysis to characterize samples, variants, isoforms, and biological context.</p>
+        <a href="/services/ngs/">Explore NGS &amp; multi-omics &rarr;</a>
+      </article>
+      <article class="pillar-card">
+        <div class="pillar-card__top"><span>03 · BIOPROCESSING</span><div class="pillar-icon pillar-icon--nodes" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
         <h3>Microbial sequencing</h3>
         <p>Whole-genome sequencing, metagenomics, and amplicon approaches for biomanufacturing QC questions and characterization of engineered microorganisms.</p>
         <a href="/services/microbiology/">Explore microbiology &rarr;</a>
       </article>
       <article class="pillar-card">
-        <div class="pillar-card__top"><span>03 · RESEARCH</span><div class="pillar-icon pillar-icon--fluid" aria-hidden="true"><i></i><i></i><i></i></div></div>
+        <div class="pillar-card__top"><span>04 · RESEARCH</span><div class="pillar-icon pillar-icon--fluid" aria-hidden="true"><i></i><i></i><i></i></div></div>
         <h3>Methylation &amp; native modifications</h3>
         <p>Nanopore-based research workflows for direct DNA/RNA modification detection, methylation analysis, variant detection, and phasing.</p>
         <a href="/services/methylation/">Explore methylation &rarr;</a>
@@ -74,31 +119,48 @@ permalink: "/"
   </div>
 </section>
 
-<section class="landing-section landing-section--light">
+<section class="landing-section landing-section--light" id="workflow">
   <div class="landing-shell">
     <div class="landing-section__intro landing-section__intro--wide">
-      <div class="landing-kicker landing-kicker--dark"><span></span> A Nucleome Informatics initiative</div>
-      <h2>Programmable Bio is the biopharma-facing <em>initiative.</em></h2>
-      <p>Nucleome Informatics is a Hyderabad-based genomics company offering sequencing, multi-omics, and bioinformatics services. Programmable Bio focuses that expertise on selected biopharma applications.</p>
+      <div class="landing-kicker landing-kicker--dark"><span></span> From in silico to wet-lab validation</div>
+      <h2>Make the next experiment <em>more informed.</em></h2>
+      <p>Programmable Bio frames a practical design-build-test-learn loop around services Nucleome provides today. Computational design can start with your team; Nucleome scopes the study, generates sequencing evidence, and supports interpretation through genomics and bioinformatics.</p>
     </div>
     <div class="pillar-grid">
       <article class="pillar-card">
-        <div class="pillar-card__top"><span>01</span></div>
-        <h3>Scope the question</h3>
-        <p>Share a non-confidential overview of your molecule, samples, study stage, and quality or research objective.</p>
+        <div class="pillar-card__top"><span>01 · COMPUTE</span></div>
+        <h3>Start in silico</h3>
+        <p>Bring a computational hypothesis, candidate sequence set, sample cohort, or biological question. The design and input material remain yours.</p>
       </article>
       <article class="pillar-card">
-        <div class="pillar-card__top"><span>02</span></div>
-        <h3>Agree the approach</h3>
-        <p>Nucleome can discuss method fit, sample requirements, platform, documentation expectations, and a project-specific scope.</p>
+        <div class="pillar-card__top"><span>02 · TEST</span></div>
+        <h3>Generate experimental evidence</h3>
+        <p>Work with Nucleome to select relevant NGS, nanopore QC, or multi-omics workflows and define sample, platform, and analysis requirements.</p>
       </article>
       <article class="pillar-card">
-        <div class="pillar-card__top"><span>03</span></div>
-        <h3>Confirm before intake</h3>
-        <p>Timelines, deliverables, method transfer, and suitability for regulated use are agreed for each project; no status or outcome is assumed in advance.</p>
+        <div class="pillar-card__top"><span>03 · LEARN</span></div>
+        <h3>Interpret and iterate</h3>
+        <p>Use sequencing results, quality context, and bioinformatics analysis to refine the biological question and prioritize the next experiment.</p>
       </article>
     </div>
-    <p class="landing-source-note">Sequencing and service scope depend on the project and sample. Method suitability, regulatory requirements, and acceptance criteria should be confirmed directly with Nucleome.</p>
+    <p class="landing-source-note">Programmable Bio connects computational starting points to Nucleome's sequencing, QC, and analysis services; it does not imply that Nucleome supplies every in-silico model, assay, or wet-lab procedure. Project fit, method suitability, regulatory requirements, and deliverables are confirmed directly with Nucleome.</p>
+  </div>
+</section>
+
+<section class="landing-section landing-section--pipeline" id="capabilities">
+  <div class="landing-shell">
+    <div class="landing-section__intro landing-section__intro--center">
+      <div class="landing-kicker"><span></span> Nucleome's evidence stack</div>
+      <h2>Match sequencing depth to <em>the biology.</em></h2>
+      <p>Multiple sequencing platforms and analysis capabilities let study design follow the question, not a single technology.</p>
+    </div>
+    <ol class="pipeline">
+      <li><span class="pipeline__number">01</span><div class="pipeline__glyph" aria-hidden="true">HiFi</div><h3>Accurate long reads</h3><p>PacBio long-read genomics for assembly, structural variation, phasing, and full-length isoforms.</p></li>
+      <li><span class="pipeline__number">02</span><div class="pipeline__glyph" aria-hidden="true">ONT</div><h3>Ultra-long reads</h3><p>Oxford Nanopore sequencing for long-read studies, native modification analysis, and plasmid or mRNA QC discussions.</p></li>
+      <li><span class="pipeline__number">03</span><div class="pipeline__glyph" aria-hidden="true">NGS</div><h3>Short-read &amp; targeted</h3><p>High-throughput and targeted sequencing for genomics, transcriptomics, and microbiome research.</p></li>
+      <li><span class="pipeline__number">04</span><div class="pipeline__glyph" aria-hidden="true">AI/ML</div><h3>Integrated analysis</h3><p>Bioinformatics and multi-omics integration to connect sequence-level findings to the study question.</p></li>
+    </ol>
+    <div class="pipeline-note"><span>Study design</span><p>Platform selection, sample fit, analysis scope, and delivery expectations are agreed for each project.</p><a href="/services/ngs/">See NGS services &rarr;</a></div>
   </div>
 </section>
 
@@ -106,8 +168,8 @@ permalink: "/"
   <div class="landing-shell landing-cta__inner">
     <div>
       <div class="landing-kicker"><span></span> Start a conversation</div>
-      <h2>Discuss your biopharma <em>QC question.</em></h2>
-      <p>Contact Nucleome Informatics to discuss plasmid or mRNA QC, microbial sequencing, or a related genomics study.</p>
+      <h2>Bring your computational question to <em>the lab.</em></h2>
+      <p>Contact Nucleome Informatics to discuss a path from in-silico hypotheses to nanopore QC, NGS, multi-omics, and bioinformatics-supported validation.</p>
     </div>
     <div class="landing-contact">
       <a class="landing-button" href="{{ site.contactUrl }}">Enquire with Nucleome <span aria-hidden="true">&rarr;</span></a>
@@ -120,8 +182,8 @@ permalink: "/"
 <footer class="landing-footer">
   <div class="landing-shell">
     <div class="landing-footer__top">
-      <div class="landing-footer__brand"><a href="/" class="landing-brand"><span class="landing-brand__mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Programmable <span>Bio</span></span></a><p>A biopharma genomics initiative of Nucleome Informatics.</p></div>
-      <div><h3>Services</h3><a href="/services/biopharma-qc/">Nanopore biopharma QC</a><a href="/services/microbiology/">Microbiology sequencing</a><a href="/services/methylation/">Methylation analysis</a></div>
+      <div class="landing-footer__brand"><a href="/" class="landing-brand"><span class="landing-brand__mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Programmable <span>Bio</span></span></a><p>A programmable biology initiative of Nucleome Informatics.</p></div>
+      <div><h3>Services</h3><a href="/services/biopharma-qc/">Nanopore biopharma QC</a><a href="/services/ngs/">NGS &amp; multi-omics</a><a href="/services/microbiology/">Microbiology sequencing</a><a href="/services/methylation/">Methylation analysis</a></div>
       <div><h3>About</h3><a href="/how-it-works.html">Our approach</a><a href="{{ site.companyUrl }}">Nucleome Informatics</a><a href="{{ site.contactUrl }}">Contact</a></div>
       <div><h3>Contact</h3><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="tel:+914040114169">+91 40 4011 4169</a><a href="/privacy.html">Privacy</a></div>
     </div>
