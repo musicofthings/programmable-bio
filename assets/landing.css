@@ -392,11 +392,11 @@ body.landing-page {
 
 .qc-overview { padding: 32px; }
 .qc-overview__eyebrow { margin: 0 0 8px; color: var(--accent); font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-.qc-overview h2 { margin: 0 0 12px; color: var(--ink); font-size: clamp(26px, 3vw, 36px); letter-spacing: -.04em; line-height: 1.15; }
+.qc-overview h2 { margin: 0 0 12px; color: #f5f5f5; font-size: clamp(26px, 3vw, 36px); letter-spacing: -.04em; line-height: 1.15; }
 .qc-overview h2 span { color: var(--accent); }
-.qc-overview > p:not(.qc-overview__eyebrow) { color: var(--ink-secondary); font-size: 14px; }
+.qc-overview > p:not(.qc-overview__eyebrow) { color: #d3d3d3; font-size: 14px; }
 .qc-overview ul { margin: 24px 0 0; padding: 0; list-style: none; }
-.qc-overview li { margin: 0; padding: 12px 0; border-top: 1px solid var(--border); color: var(--ink-secondary); font-size: 12px; }
+.qc-overview li { margin: 0; padding: 12px 0; border-top: 1px solid rgba(255, 255, 255, .18); color: #e0e0e0; font-size: 12px; }
 .qc-overview li::before { content: "→"; margin-right: 10px; color: var(--accent); }
 .landing-source-note { margin: 28px 0 0; color: var(--ink-muted); font-size: 12px; }
 .landing-contact a:not(.landing-button) { color: #d3eadc; }
