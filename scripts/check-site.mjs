@@ -32,12 +32,22 @@ const banned = [
   /Discovery Sprint/i,
   /\bOmicsOS\b/i,
   /\bClinicalBridge\b/i,
-  /Execution Broker/i
+  /Execution Broker/i,
+  /\bLabOS\b/i,
+  /\bApollo\b/i,
+  /\binvestor\b/i,
+  /Episteme/i,
+  /FormSubmit/i,
+  /skannan@/i,
+  /protein expression/i
 ];
 
 for (const file of htmlFiles) {
   const html = fs.readFileSync(file, "utf8");
-  const urlPath = `/${path.relative(root, file).split(path.sep).join("/")}`;
+  const filePath = `/${path.relative(root, file).split(path.sep).join("/")}`;
+  const urlPath = filePath.endsWith("/index.html")
+    ? filePath.slice(0, -"index.html".length)
+    : filePath;
   const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((match) => match[1]);
   const duplicates = ids.filter((id, index) => ids.indexOf(id) !== index);
   if (duplicates.length) {

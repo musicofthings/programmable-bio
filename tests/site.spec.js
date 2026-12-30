@@ -3,15 +3,12 @@ const AxeBuilder = require("@axe-core/playwright").default;
 
 const corePages = [
   "/",
+  "/services/biopharma-qc/",
+  "/services/microbiology/",
+  "/services/methylation/",
   "/how-it-works.html",
-  "/platform.html",
-  "/apollo.html",
-  "/landscape.html",
   "/express-interest.html",
-  "/investors.html",
-  "/privacy.html",
-  "/services/expression/",
-  "/investor-deck.html"
+  "/privacy.html"
 ];
 
 for (const url of corePages) {
@@ -46,94 +43,67 @@ test("mobile navigation is keyboard-operable", async ({ page }, testInfo) => {
   await expect(toggle).toBeFocused();
   await toggle.press("Enter");
   await expect(toggle).toHaveAttribute("aria-expanded", "true");
-  await expect(page.getByRole("link", { name: "Run an experiment", exact: true })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Biopharma QC", exact: true })).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(toggle).toHaveAttribute("aria-expanded", "false");
   await expect(toggle).toBeFocused();
 });
 
-test("customer EOI exposes required safe-intake controls", async ({ page }) => {
+test("homepage prioritizes nanopore biopharma QC and attributes the initiative to Nucleome", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.getByRole("heading", { name: /Sequence-level evidence for biopharma quality/ })).toBeVisible();
+  await expect(page.getByText("A biopharma initiative of Nucleome Informatics", { exact: true })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Discuss a QC project" })).toHaveAttribute(
+    "href",
+    "https://www.nucleomeinfo.com/contact/"
+  );
+  await expect(page.getByRole("heading", { name: "Nanopore plasmid & mRNA QC" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Microbial sequencing" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Methylation & native modifications" })).toBeVisible();
+});
+
+test("QC page distinguishes brochure positioning from regulatory qualification", async ({ page }) => {
+  await page.goto("/services/biopharma-qc/");
+  await expect(page.getByRole("heading", { name: /Nanopore sequencing for plasmid and mRNA QC/ })).toBeVisible();
+  await expect(page.getByText(/does not establish that a workflow is GMP-certified/)).toBeVisible();
+  await page.getByText("Can this support a regulated workflow?").click();
+  await expect(page.getByText(/Regulated-use suitability is not assumed/)).toBeVisible();
+});
+
+test("project enquiry directs users to Nucleome and warns against sending sensitive material", async ({ page }) => {
   await page.goto("/express-interest.html");
-  await expect(page.getByLabel("Full name")).toBeVisible();
-  await expect(page.getByLabel("Closest assay class")).toBeVisible();
-  await expect(page.getByLabel("Non-confidential project summary")).toBeVisible();
-  await expect(page.getByRole("button", { name: "Submit EOI →" })).toBeVisible();
-  await expect(page.getByText("Do not submit confidential sequences")).toBeVisible();
+  await expect(page.getByRole("link", { name: /Open Nucleome's project enquiry form/ })).toHaveAttribute(
+    "href",
+    "https://www.nucleomeinfo.com/contact/"
+  );
+  await expect(page.getByText(/Do not send proprietary sequences, patient data/)).toBeVisible();
+  await expect(page.locator("form")).toHaveCount(0);
 });
 
-test("expression planning calculator supports INR, tiers, replicates, and shipping FAQ", async ({ page }) => {
-  await page.goto("/services/expression/");
-  await expect(page.getByRole("heading", { name: "Expression", level: 1 })).toBeVisible();
-  await expect(page.locator('.site-nav a[href="/services/expression/"]')).toHaveAttribute("aria-current", "page");
-  await expect(page.getByRole("contentinfo").getByRole("link", { name: "Expression service" })).toBeVisible();
-  await expect(page.locator("#grand-total")).toHaveText("$4,740");
-
-  await page.getByRole("button", { name: "INR" }).click();
-  await expect(page.locator("#grand-total")).toContainText("₹");
-
-  await page.getByRole("button", { name: "USD" }).click();
-  for (const [count, tier, price] of [
-    [47, "T1", "$89"],
-    [48, "T2", "$79"],
-    [91, "T3", "$69"],
-    [189, "T4", "$59"],
-    [401, "T5", "$49"]
-  ]) {
-    await page.locator("#protein-count").fill(String(count));
-    await expect(page.locator("#tier-name")).toHaveText(tier);
-    await expect(page.locator("#unit-price")).toHaveText(price);
-  }
-
-  await page.locator("#protein-count").fill("60");
-  await page.getByRole("button", { name: "3 Triplicate" }).click();
-  await expect(page.locator("#replicate-cost")).toHaveText("$540");
-  await expect(page.locator("#grand-total")).toHaveText("$5,280");
-
-  await page.getByText("Can protein samples be shipped to me in India?").click();
-  await expect(page.getByText(/Sequel LifeCare/).last()).toBeVisible();
+test("shared navigation and footer retain the brand and Nucleome attribution", async ({ page }) => {
+  await page.goto("/services/microbiology/");
+  await expect(page.locator(".site-nav .nav-brand")).toContainText("Programmable Bio");
+  await expect(page.getByRole("contentinfo")).toContainText("A biopharma initiative of Nucleome Informatics");
+  await expect(page.getByRole("contentinfo").locator('a[href="mailto:info@nucleomeinfo.com"]').first()).toHaveAttribute(
+    "href",
+    "mailto:info@nucleomeinfo.com"
+  );
 });
 
-test("footer uses the Programmable Bio contact address", async ({ page }) => {
-  await page.goto("/how-it-works.html");
-  const contact = page.getByRole("contentinfo").getByRole("link", { name: "skannan@programmablebio.tech" });
-  await expect(contact).toHaveAttribute("href", "mailto:skannan@programmablebio.tech");
+test("legacy investor content redirects to the current homepage", async ({ page }) => {
+  await page.goto("/investor-deck.html");
+  await page.waitForURL("**/");
+  await expect(page.getByRole("heading", { name: /Sequence-level evidence for biopharma quality/ })).toBeVisible();
 });
 
-for (const [url, sourceUrl] of [
-  ["/express-interest.html", "https://programmablebio.tech/express-interest.html"],
-  ["/investors.html", "https://programmablebio.tech/investors.html"]
-]) {
-  test(`${url} has the documented FormSubmit wiring`, async ({ page }) => {
-    await page.goto(url);
-    const form = page.locator('form[action^="https://formsubmit.co/"]');
-    await expect(form).toHaveCount(1);
-    await expect(form).toHaveAttribute("method", "POST");
-    await expect(form).toHaveAttribute("accept-charset", "UTF-8");
-    await expect(form.locator('input[name="_next"]')).toHaveValue(
-      "https://programmablebio.tech/thanks.html"
-    );
-    await expect(form.locator('input[name="_url"]')).toHaveValue(sourceUrl);
-    await expect(form.locator('input[name="_template"]')).toHaveValue("table");
-    await expect(form.locator('input[name="_honey"]')).toBeHidden();
-    await expect(form.locator('input[name="email"]')).toHaveCount(1);
-    await expect(form.locator('input[name="_captcha"]')).toHaveCount(0);
-  });
-}
-
-test("legacy URLs redirect to current content", async ({ page }) => {
-  await page.goto("/clinical.html");
-  await page.waitForURL("**/apollo.html");
-  await expect(page.locator("h1")).toContainText("proposed Apollo");
-});
-
-test("captures core-page visual artifacts", async ({ page }, testInfo) => {
+test("captures current service page visual artifacts", async ({ page }, testInfo) => {
   for (const [name, url] of [
     ["home", "/"],
-    ["customer-eoi", "/express-interest.html"],
-    ["investor-deck", "/investor-deck.html"]
+    ["biopharma-qc", "/services/biopharma-qc/"],
+    ["microbiology", "/services/microbiology/"]
   ]) {
     await page.goto(url);
-    const image = await page.screenshot({ fullPage: name !== "investor-deck" });
+    const image = await page.screenshot({ fullPage: true });
     await testInfo.attach(`${testInfo.project.name}-${name}`, {
       body: image,
       contentType: "image/png"

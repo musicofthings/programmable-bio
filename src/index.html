@@ -1,7 +1,7 @@
 ---
 layout: layouts/landing.njk
-title: "Empirical data for computational protein design"
-description: "Send computational protein designs into an autonomous wet-lab workflow and receive structured, model-ready experimental data."
+title: "Biopharma genomics and nanopore QC"
+description: "Programmable Bio is a biopharma genomics initiative of Nucleome Informatics, with nanopore-based plasmid and mRNA QC at the centre."
 navActive: "home"
 extraCss: landing.css
 permalink: "/"
@@ -9,236 +9,123 @@ permalink: "/"
 <section class="landing-hero">
   <div class="landing-shell landing-hero__grid">
     <div class="landing-hero__copy">
-      <div class="landing-kicker"><span></span> Autonomous R&amp;D cell &middot; Hyderabad, India</div>
-      <h1>Turn in-silico protein designs into <em>empirical biophysical data.</em></h1>
-      <p class="landing-hero__lead">Close the loop between generative models and in-vitro reality. Submit candidate sequences for reviewed execution; our autonomous lab translates suitable designs into controlled wet-lab workflows and structured results.</p>
+      <div class="landing-kicker"><span></span> A biopharma initiative of Nucleome Informatics</div>
+      <h1>Sequence-level evidence for <em>biopharma quality.</em></h1>
+      <p class="landing-hero__lead">Programmable Bio brings Nucleome Informatics' genomics capabilities to biopharma teams, with Oxford Nanopore-based plasmid and mRNA QC as the lead service.</p>
       <div class="landing-actions">
-        <a class="landing-button" href="/express-interest.html">Launch your library <span aria-hidden="true">&rarr;</span></a>
-        <a class="landing-text-link" href="#developers">Explore the developer workflow <span aria-hidden="true">&darr;</span></a>
+        <a class="landing-button" href="{{ site.contactUrl }}">Discuss a QC project <span aria-hidden="true">&rarr;</span></a>
+        <a class="landing-text-link" href="#services">Explore biopharma services <span aria-hidden="true">&darr;</span></a>
       </div>
-      <div class="landing-proof" role="group" aria-label="Current operating status">
-        <div><strong>Operational</strong><span>Autonomous R&amp;D cell</span></div>
-        <div><strong>Reviewed</strong><span>Pilot intake and feasibility</span></div>
-        <div><strong>Structured</strong><span>Data with provenance</span></div>
+      <div class="landing-proof" role="group" aria-label="Programmable Bio focus">
+        <div><strong>Plasmid DNA</strong><span>Nanopore-based QC</span></div>
+        <div><strong>mRNA</strong><span>Nanopore-based QC</span></div>
+        <div><strong>Hyderabad</strong><span>Nucleome Informatics</span></div>
       </div>
     </div>
 
-    <div class="code-window" role="region" aria-label="Python SDK concept preview">
+    <div class="code-window" role="region" aria-label="Biopharma QC overview">
       <div class="code-window__bar">
         <div class="code-window__dots" aria-hidden="true"><i></i><i></i><i></i></div>
-        <span>experiment.py</span>
-        <button type="button" class="code-copy" data-copy-code aria-label="Copy Python example">Copy</button>
+        <span>Biopharma QC</span>
       </div>
-      <div class="code-window__status"><span></span> SDK interface preview</div>
-      <pre><code><span class="c-purple">import</span> programmablebio <span class="c-purple">as</span> pb
-
-client = pb.<span class="c-blue">Foundry</span>(api_key=<span class="c-green">"pb_live_..."</span>)
-
-experiment = client.experiments.<span class="c-blue">create</span>(
-    name=<span class="c-green">"binder-screen-r04"</span>,
-    target=<span class="c-green">"HER2_ECD"</span>,
-    designs=<span class="c-green">"candidates.fasta"</span>,
-    assays=[
-        pb.assays.<span class="c-blue">BindingKinetics</span>(),
-        pb.assays.<span class="c-blue">Thermostability</span>(),
-        pb.assays.<span class="c-blue">ExpressionYield</span>()
-    ]
-)
-
-<span class="c-muted"># proposed standardized interface</span>
-<span class="c-purple">print</span>(experiment.status)
-<span class="c-output">→ FEASIBILITY_REVIEW</span></code></pre>
-      <div class="code-window__footer"><span>Python 3.12</span><span>API surface under development</span></div>
+      <div class="code-window__status"><span></span> Nanopore sequencing services</div>
+      <div class="qc-overview">
+        <p class="qc-overview__eyebrow">QC test packs</p>
+        <h2>Plasmid DNA <span>&amp;</span> mRNA</h2>
+        <p>Discuss sample type, study stage, quality requirements, and the documentation your team needs.</p>
+        <ul>
+          <li>Oxford Nanopore sequencing</li>
+          <li>Method-transfer and device-support discussions</li>
+          <li>Scope and suitability agreed for each project</li>
+        </ul>
+      </div>
+      <div class="code-window__footer"><span>Programmable Bio</span><span>By Nucleome Informatics</span></div>
     </div>
   </div>
 </section>
 
-<section class="ecosystem" aria-label="Computational ecosystem">
-  <div class="landing-shell ecosystem__inner">
-    <span class="ecosystem__label">Designed to fit computational workflows</span>
-    <div class="ecosystem__logos" role="group" aria-label="Compatible workflow inputs">
-      <span>RFdiffusion</span><span>AlphaFold</span><span>ESMFold</span><span>Boltz</span><span>Chai</span><span>ProteinMPNN</span><span>Nextflow</span>
-    </div>
-  </div>
-</section>
-
-<section class="landing-section landing-section--problem" id="platform">
+<section class="landing-section landing-section--problem" id="services">
   <div class="landing-shell">
     <div class="landing-section__intro landing-section__intro--wide">
-      <div class="landing-kicker landing-kicker--dark"><span></span> The atom-bit bottleneck</div>
-      <h2>Generative design takes milliseconds. <em>Physical validation still takes months.</em></h2>
-      <p>Structure prediction and de novo protein generation have accelerated design in the world of bits. Validation in the world of atoms remains constrained by manual handling, reagent lead times, consumable costs, and protocols that were never designed for machine-scale iteration.</p>
+      <div class="landing-kicker landing-kicker--dark"><span></span> Biopharma services</div>
+      <h2>Start with the molecule. <em>Choose the sequencing question.</em></h2>
+      <p>Prioritized for biopharma quality and research needs, with service scope confirmed with Nucleome before project intake.</p>
     </div>
-    <div class="bottleneck-map">
-      <div class="bottleneck-map__side">
-        <span class="bottleneck-map__eyebrow">Digital abundance</span>
-        <strong>10<sup>4</sup>–10<sup>6</sup></strong>
-        <p>candidate sequences generated</p>
-      </div>
-      <div class="bottleneck-map__bridge" aria-hidden="true">
-        <i></i><i></i><i></i>
-        <span>translation gap</span>
-      </div>
-      <div class="bottleneck-map__side bottleneck-map__side--physical">
-        <span class="bottleneck-map__eyebrow">Physical scarcity</span>
-        <strong>10<sup>1</sup>–10<sup>2</sup></strong>
-        <p>variants commonly validated</p>
-      </div>
-    </div>
-    <div class="landing-statement">
-      <span>Our thesis</span>
-      <p>Abstract laboratory complexity into a repeatable execution layer: <strong>sequence in, evidence and provenance out.</strong></p>
+    <div class="pillar-grid">
+      <article class="pillar-card">
+        <div class="pillar-card__top"><span>01 · PRIORITY</span><div class="pillar-icon pillar-icon--signal" aria-hidden="true"><i></i></div></div>
+        <h3>Nanopore plasmid &amp; mRNA QC</h3>
+        <p>Sequencing-based QC test packs for plasmid DNA and mRNA. Discuss development-stage needs, workflow documentation, method transfer, and device support.</p>
+        <a href="/services/biopharma-qc/">Explore biopharma QC &rarr;</a>
+      </article>
+      <article class="pillar-card">
+        <div class="pillar-card__top"><span>02 · BIOPROCESSING</span><div class="pillar-icon pillar-icon--nodes" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+        <h3>Microbial sequencing</h3>
+        <p>Whole-genome sequencing, metagenomics, and amplicon approaches for biomanufacturing QC questions and characterization of engineered microorganisms.</p>
+        <a href="/services/microbiology/">Explore microbiology &rarr;</a>
+      </article>
+      <article class="pillar-card">
+        <div class="pillar-card__top"><span>03 · RESEARCH</span><div class="pillar-icon pillar-icon--fluid" aria-hidden="true"><i></i><i></i><i></i></div></div>
+        <h3>Methylation &amp; native modifications</h3>
+        <p>Nanopore-based research workflows for direct DNA/RNA modification detection, methylation analysis, variant detection, and phasing.</p>
+        <a href="/services/methylation/">Explore methylation &rarr;</a>
+      </article>
     </div>
   </div>
 </section>
 
 <section class="landing-section landing-section--light">
   <div class="landing-shell">
-    <div class="landing-section__intro">
-      <div class="landing-kicker landing-kicker--dark"><span></span> Platform architecture</div>
-      <h2>Build the wet lab for <em>machine-scale iteration.</em></h2>
-      <p>Three integrated layers turn a candidate library into a measurable design&ndash;build&ndash;test&ndash;learn cycle.</p>
+    <div class="landing-section__intro landing-section__intro--wide">
+      <div class="landing-kicker landing-kicker--dark"><span></span> A Nucleome Informatics initiative</div>
+      <h2>Programmable Bio is the biopharma-facing <em>initiative.</em></h2>
+      <p>Nucleome Informatics is a Hyderabad-based genomics company offering sequencing, multi-omics, and bioinformatics services. Programmable Bio focuses that expertise on selected biopharma applications.</p>
     </div>
     <div class="pillar-grid">
       <article class="pillar-card">
-        <div class="pillar-card__top"><span>01</span><div class="pillar-icon pillar-icon--fluid" aria-hidden="true"><i></i><i></i><i></i></div></div>
-        <h3>Autonomous microfluidic workcells</h3>
-        <p>Miniaturized workflows are designed to reduce manual transfers and reagent use while increasing the number of conditions that can be explored per run.</p>
-        <ul><li>Cell-free expression workflows</li><li>Controlled microscale handling</li><li>Instrument telemetry and provenance</li></ul>
+        <div class="pillar-card__top"><span>01</span></div>
+        <h3>Scope the question</h3>
+        <p>Share a non-confidential overview of your molecule, samples, study stage, and quality or research objective.</p>
       </article>
       <article class="pillar-card">
-        <div class="pillar-card__top"><span>02</span><div class="pillar-icon pillar-icon--signal" aria-hidden="true"><i></i></div></div>
-        <h3>Biophysical characterization</h3>
-        <p>Move beyond binary readouts toward kinetic, stability, expression, and yield measurements that support real design decisions.</p>
-        <ul><li>Rate and affinity measurements</li><li>Thermal transition profiles</li><li>Raw files alongside parsed results</li></ul>
+        <div class="pillar-card__top"><span>02</span></div>
+        <h3>Agree the approach</h3>
+        <p>Nucleome can discuss method fit, sample requirements, platform, documentation expectations, and a project-specific scope.</p>
       </article>
       <article class="pillar-card">
-        <div class="pillar-card__top"><span>03</span><div class="pillar-icon pillar-icon--nodes" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
-        <h3>ML-ready orchestration</h3>
-        <p>Normalize experimental output into versioned data objects built to flow back into feature stores, notebooks, and active-learning loops.</p>
-        <ul><li>Machine-readable result schemas</li><li>Quality-control context</li><li>Lineage from design to measurement</li></ul>
+        <div class="pillar-card__top"><span>03</span></div>
+        <h3>Confirm before intake</h3>
+        <p>Timelines, deliverables, method transfer, and suitability for regulated use are agreed for each project; no status or outcome is assumed in advance.</p>
       </article>
     </div>
+    <p class="landing-source-note">Sequencing and service scope depend on the project and sample. Method suitability, regulatory requirements, and acceptance criteria should be confirmed directly with Nucleome.</p>
   </div>
 </section>
 
-<section class="landing-section landing-section--pipeline">
-  <div class="landing-shell">
-    <div class="landing-section__intro landing-section__intro--center">
-      <div class="landing-kicker"><span></span> End-to-end execution</div>
-      <h2>One continuous path from <em>FASTA to feedback.</em></h2>
-    </div>
-    <ol class="pipeline">
-      <li><span class="pipeline__number">01</span><div class="pipeline__glyph" aria-hidden="true">{AT}</div><h3>Candidate batch</h3><p>FASTA or CSV sequences with target and control specifications.</p></li>
-      <li><span class="pipeline__number">02</span><div class="pipeline__glyph" aria-hidden="true">&lt;/&gt;</div><h3>Reviewed dispatch</h3><p>Feasibility, synthesis-rule checks, scope, and quoted execution plan.</p></li>
-      <li><span class="pipeline__number">03</span><div class="pipeline__glyph" aria-hidden="true">&#8942;&#8942;</div><h3>Foundry execution</h3><p>Automated expression and instrumented assay workflows.</p></li>
-      <li><span class="pipeline__number">04</span><div class="pipeline__glyph" aria-hidden="true">{ }</div><h3>Structured return</h3><p>Measurements, raw files, QC context, and run provenance.</p></li>
-    </ol>
-    <div class="pipeline-note"><span>Current access</span><p>Programs begin with technical review. Self-serve ordering and programmatic dispatch follow as each workflow is standardized.</p><a href="/how-it-works.html">See how it works &rarr;</a></div>
-  </div>
-</section>
-
-<section class="landing-section landing-section--assays" id="assays">
-  <div class="landing-shell">
-    <div class="landing-section__intro landing-section__intro--wide">
-      <div class="landing-kicker landing-kicker--dark"><span></span> Assay matrix</div>
-      <h2>Measurements that help models <em>learn what is real.</em></h2>
-      <p>The matrix below describes the standardization direction for the platform. Availability and turnaround are confirmed during feasibility review for every pilot.</p>
-    </div>
-    <div class="assay-table-wrap" tabindex="0" aria-label="Scrollable assay matrix">
-      <table class="assay-table">
-        <thead><tr><th>Assay class</th><th>Primary readouts</th><th>Method direction</th><th>Status</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Binding kinetics</strong><span>Interaction quality</span></td><td><code>k<sub>on</sub></code> <code>k<sub>off</sub></code> <code>K<sub>D</sub></code></td><td>BLI / label-free kinetic methods</td><td><span class="status-chip status-chip--review">Pilot review</span></td></tr>
-          <tr><td><strong>Thermostability</strong><span>Folding and aggregation</span></td><td><code>T<sub>m</sub></code> <code>T<sub>onset</sub></code> <code>T<sub>agg</sub></code></td><td>Thermal shift / light-scattering methods</td><td><span class="status-chip status-chip--planned">Planned expansion</span></td></tr>
-          <tr><td><strong>Expression &amp; yield</strong><span>Manufacturability signal</span></td><td>Soluble yield &middot; total yield</td><td>Fluorometric / capillary methods</td><td><span class="status-chip status-chip--review">Pilot review</span></td></tr>
-          <tr><td><strong>Enzyme kinetics</strong><span>Functional performance</span></td><td><code>V<sub>max</sub></code> <code>K<sub>m</sub></code> <code>k<sub>cat</sub></code></td><td>Absorbance / fluorescence traces</td><td><span class="status-chip status-chip--custom">Custom scope</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="assay-footnote">No fixed turnaround is promised until input materials, controls, assay maturity, and capacity are reviewed.</p>
-  </div>
-</section>
-
-<section class="landing-section landing-section--developer" id="developers">
-  <div class="landing-shell developer-grid">
-    <div>
-      <div class="landing-kicker"><span></span> Infrastructure as code</div>
-      <h2>Wet-lab experiments orchestrated from <em>your terminal.</em></h2>
-      <p class="developer-lead">The product direction is an authenticated interface that lets computational teams validate, dispatch, observe, and retrieve experiments without losing lineage.</p>
-      <div class="integration-list">
-        <div><span>01</span><p><strong>Workflow-native</strong>Planned adapters for Nextflow and Snakemake pipelines.</p></div>
-        <div><span>02</span><p><strong>Analysis-ready</strong>JSON objects designed for Pandas, Polars, and PyTorch.</p></div>
-        <div><span>03</span><p><strong>Deterministic lineage</strong>Connect generation runs, synthesis lots, telemetry, and raw data.</p></div>
-      </div>
-    </div>
-    <div class="terminal-window" role="region" aria-label="Command line interface concept preview">
-      <div class="terminal-window__bar"><span></span><span></span><span></span><b>pb-cli — zsh</b></div>
-      <pre><code><span class="terminal-prompt">$</span> pip install programmablebio
-<span class="terminal-muted"># interface preview; package not yet public</span>
-
-<span class="terminal-prompt">$</span> pb validate \
-  --library ./candidates.fasta \
-  --platform nanoliter-v2
-
-<span class="terminal-ok">✓ 96 sequences parsed</span>
-<span class="terminal-ok">✓ synthesis rules checked</span>
-<span class="terminal-warn">! 3 variants need manual review</span>
-
-<span class="terminal-prompt">$</span> pb deploy \
-  --target HER2_ECD \
-  --assay binding_kinetics
-
-<span class="terminal-output">Experiment prepared for feasibility review.</span></code></pre>
-    </div>
-  </div>
-</section>
-
-<section class="landing-section landing-section--benchmarks" id="benchmarks">
-  <div class="landing-shell benchmark-grid">
-    <div class="benchmark-visual" aria-hidden="true">
-      <div class="benchmark-axis benchmark-axis--y"></div><div class="benchmark-axis benchmark-axis--x"></div>
-      <span class="benchmark-dot benchmark-dot--1"></span><span class="benchmark-dot benchmark-dot--2"></span><span class="benchmark-dot benchmark-dot--3"></span><span class="benchmark-dot benchmark-dot--4"></span><span class="benchmark-dot benchmark-dot--5"></span><span class="benchmark-dot benchmark-dot--6"></span><span class="benchmark-dot benchmark-dot--7"></span>
-      <div class="benchmark-line"></div><small>predicted confidence</small><small>measured performance</small>
-    </div>
-    <div>
-      <div class="landing-kicker landing-kicker--dark"><span></span> Open science &amp; validation</div>
-      <h2>Empirical ground truth for the <em>computational community.</em></h2>
-      <p>Generative biology needs benchmarks that connect model outputs to physical measurements. We intend to publish carefully scoped, de-identified datasets that make that gap visible and measurable.</p>
-      <a class="landing-text-link landing-text-link--dark" href="/case-studies.html">Explore illustrative programs <span aria-hidden="true">&rarr;</span></a>
-    </div>
-  </div>
-</section>
-
-<section class="landing-cta" id="access">
+<section class="landing-cta" id="contact">
   <div class="landing-shell landing-cta__inner">
     <div>
-      <div class="landing-kicker"><span></span> Foundry access</div>
-      <h2>Ready to bridge design and <em>physical validation?</em></h2>
-      <p>Start with a non-confidential description of your candidate library. We’ll assess fit, define the assay scope, and return a proposed execution plan.</p>
+      <div class="landing-kicker"><span></span> Start a conversation</div>
+      <h2>Discuss your biopharma <em>QC question.</em></h2>
+      <p>Contact Nucleome Informatics to discuss plasmid or mRNA QC, microbial sequencing, or a related genomics study.</p>
     </div>
-    <form class="access-form" action="{{ site.formAction }}" method="POST" accept-charset="UTF-8">
-      <input type="hidden" name="_subject" value="Foundry access request — Programmable Bio">
-      <input type="hidden" name="_next" value="{{ site.url }}{{ site.thanksUrl }}">
-      <input type="hidden" name="_url" value="{{ site.url }}/">
-      <input type="hidden" name="_template" value="table">
-      <input type="text" name="_honey" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label class="sr-only" for="access-email">Corporate or institutional email</label>
-      <div class="access-form__row"><input id="access-email" type="email" name="email" autocomplete="email" placeholder="you@company.com" required><button type="submit">Request foundry access <span aria-hidden="true">&rarr;</span></button></div>
-      <p>Non-confidential contact details only. By submitting, you agree to our <a href="/privacy.html">privacy notice</a>. Trouble submitting? <a href="mailto:{{ site.email }}">Email us directly</a>.</p>
-    </form>
+    <div class="landing-contact">
+      <a class="landing-button" href="{{ site.contactUrl }}">Enquire with Nucleome <span aria-hidden="true">&rarr;</span></a>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a><br><a href="tel:+914040114169">+91 40 4011 4169</a></p>
+      <p class="landing-contact__attribution">Programmable Bio is a biopharma initiative of <a href="{{ site.companyUrl }}">Nucleome Informatics Pvt Ltd</a>, Hyderabad, India.</p>
+    </div>
   </div>
 </section>
 
 <footer class="landing-footer">
   <div class="landing-shell">
     <div class="landing-footer__top">
-      <div class="landing-footer__brand"><a href="/" class="landing-brand"><span class="landing-brand__mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Programmable <span>Bio</span></span></a><p>Autonomous experiments for programmable biology.</p></div>
-      <div><h3>Platform</h3><a href="#platform">Architecture</a><a href="#assays">Assay matrix</a><a href="/how-it-works.html">How it works</a></div>
-      <div><h3>Developers</h3><a href="#developers">Interface preview</a><a href="#developers">Pipeline integrations</a><a href="#benchmarks">Benchmarks</a></div>
-      <div><h3>Company</h3><a href="/express-interest.html">Submit a pilot</a><a href="/investors.html">Investors</a><a href="/privacy.html">Privacy</a></div>
+      <div class="landing-footer__brand"><a href="/" class="landing-brand"><span class="landing-brand__mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Programmable <span>Bio</span></span></a><p>A biopharma genomics initiative of Nucleome Informatics.</p></div>
+      <div><h3>Services</h3><a href="/services/biopharma-qc/">Nanopore biopharma QC</a><a href="/services/microbiology/">Microbiology sequencing</a><a href="/services/methylation/">Methylation analysis</a></div>
+      <div><h3>About</h3><a href="/how-it-works.html">Our approach</a><a href="{{ site.companyUrl }}">Nucleome Informatics</a><a href="{{ site.contactUrl }}">Contact</a></div>
+      <div><h3>Contact</h3><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="tel:+914040114169">+91 40 4011 4169</a><a href="/privacy.html">Privacy</a></div>
     </div>
-    <div class="landing-footer__bottom"><span>&copy; {{ site.year }} Programmable Bio. All rights reserved.</span><span>Hyderabad, India &middot; <a href="mailto:{{ site.email }}">Contact</a></span></div>
-    <p class="landing-footer__disclaimer">Platform interfaces, turnaround targets, assay coverage, and performance claims shown as previews or directions are not commitments. Final scope is confirmed during technical review.</p>
+    <div class="landing-footer__bottom"><span>&copy; {{ site.year }} Programmable Bio · A biopharma initiative of Nucleome Informatics Pvt Ltd.</span><span>Hyderabad, India</span></div>
+    <p class="landing-footer__disclaimer">{{ site.disclaimer }}</p>
   </div>
 </footer>

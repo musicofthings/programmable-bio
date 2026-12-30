@@ -1,14 +1,13 @@
 {
   "name": "Programmable Bio",
-  "tagline": "Autonomous experiments for programmable biology.",
+  "tagline": "Biopharma genomics services from Nucleome Informatics.",
   "url": "https://programmablebio.tech",
-  "email": "skannan@programmablebio.tech",
+  "email": "info@nucleomeinfo.com",
+  "companyName": "Nucleome Informatics Pvt Ltd",
+  "companyUrl": "https://www.nucleomeinfo.com/",
+  "contactUrl": "https://www.nucleomeinfo.com/contact/",
   "year": 2026,
-  "disclaimer": "Financial projections are indicative and scenario-based. Nothing on this site constitutes an offer of securities.",
-  "formAction": "https://formsubmit.co/skannan@oncophenomics.com",
-  "thanksUrl": "/thanks.html",
-  "analyticsEndpoint": "",
-  "investorDeckUrl": "/investor-deck.html",
+  "disclaimer": "Service scope, sample requirements, method suitability, and deliverables are confirmed with Nucleome for each enquiry.",
   "ogImage": "/assets/og-cover.png",
   "privacyUrl": "/privacy.html"
 }
