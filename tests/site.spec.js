@@ -65,6 +65,16 @@ test("homepage restores the in-silico-to-validation model and prioritizes nanopo
   await expect(page.getByText(/Computational design can start with your team/)).toBeVisible();
 });
 
+test("QC panel text remains readable in print media", async ({ page }) => {
+  await page.goto("/");
+  await page.emulateMedia({ media: "print" });
+  const colors = await page
+    .locator(".qc-overview h2, .qc-overview > p:not(.qc-overview__eyebrow), .qc-overview li")
+    .evaluateAll((elements) => elements.map((element) => getComputedStyle(element).color));
+  expect(colors.length).toBeGreaterThan(0);
+  expect(colors.every((color) => color === "rgb(34, 34, 34)")).toBe(true);
+});
+
 test("NGS page describes evidence-generation capabilities and scopes project claims", async ({ page }) => {
   await page.goto("/services/ngs/");
   await expect(page.getByRole("heading", { name: /NGS to connect in-silico hypotheses with measured biology/ })).toBeVisible();

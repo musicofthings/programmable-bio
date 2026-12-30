@@ -722,3 +722,11 @@ body.landing-page { background: var(--bg); color: var(--ink); font-family: var(-
   .assay-table td:nth-child(3)::before { content: "Method direction"; }
   .assay-table td:nth-child(4)::before { content: "Status"; }
 }
+
+@media print {
+  .code-window { border: 1px solid #999; background: #fff; box-shadow: none; }
+  .code-window__bar, .code-window__status, .code-window__footer { color: #222; }
+  .qc-overview__eyebrow, .qc-overview h2, .qc-overview h2 span,
+  .qc-overview > p:not(.qc-overview__eyebrow), .qc-overview li, .qc-overview li::before { color: #222; }
+  .qc-overview li { border-top-color: #999; }
+}
